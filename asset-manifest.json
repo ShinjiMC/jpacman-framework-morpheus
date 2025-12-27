@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/jpacman-framework-morpheus/static/css/main.29797df8.chunk.css",
+    "main.js": "/jpacman-framework-morpheus/static/js/main.9ccdf159.chunk.js",
+    "main.js.map": "/jpacman-framework-morpheus/static/js/main.9ccdf159.chunk.js.map",
+    "runtime-main.js": "/jpacman-framework-morpheus/static/js/runtime-main.ba3b96c1.js",
+    "runtime-main.js.map": "/jpacman-framework-morpheus/static/js/runtime-main.ba3b96c1.js.map",
+    "static/css/2.a7cecf69.chunk.css": "/jpacman-framework-morpheus/static/css/2.a7cecf69.chunk.css",
+    "static/js/2.33abb292.chunk.js": "/jpacman-framework-morpheus/static/js/2.33abb292.chunk.js",
+    "static/js/2.33abb292.chunk.js.map": "/jpacman-framework-morpheus/static/js/2.33abb292.chunk.js.map",
+    "index.html": "/jpacman-framework-morpheus/index.html",
+    "precache-manifest.591b1163a9f3031bd73ddf40990e26de.js": "/jpacman-framework-morpheus/precache-manifest.591b1163a9f3031bd73ddf40990e26de.js",
+    "service-worker.js": "/jpacman-framework-morpheus/service-worker.js",
+    "static/css/2.a7cecf69.chunk.css.map": "/jpacman-framework-morpheus/static/css/2.a7cecf69.chunk.css.map",
+    "static/css/main.29797df8.chunk.css.map": "/jpacman-framework-morpheus/static/css/main.29797df8.chunk.css.map",
+    "static/js/2.33abb292.chunk.js.LICENSE.txt": "/jpacman-framework-morpheus/static/js/2.33abb292.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.ba3b96c1.js",
+    "static/css/2.a7cecf69.chunk.css",
+    "static/js/2.33abb292.chunk.js",
+    "static/css/main.29797df8.chunk.css",
+    "static/js/main.9ccdf159.chunk.js"
+  ]
+}
