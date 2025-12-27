@@ -1,0 +1,15 @@
+*.egg-info/
+__pycache__/
+results/
+venv/
+.tox/
+.eggs/
+build/
+dist/
+extras/
+data_out3/
+docs/
+paper/
+charts/
+setup.cfg
+tox.ini
